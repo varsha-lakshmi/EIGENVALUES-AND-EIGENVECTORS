@@ -14,10 +14,18 @@ Step 5: Stop the program.
 ```
 
 ## Program:
+```
+#Program to find the eigen values and eigen vectors.
+#Developed by: VARSHA.S
+#RegisterNumber: 212225040482
 
-
-<img width="1901" height="935" alt="Screenshot 2026-11-04 105528" src="https://github.com/user-attachments/assets/e8e1c4ca-665e-4463-8404-76506301cd3a" />
-
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+a= np.array([[2,2],[1,3]])
+values,vectors=np.linalg.eig(a)
+print('Eigen values are {} and Eigen Vectors are {} '.format(values,vectors))
+```
 
 ## Output:
 
